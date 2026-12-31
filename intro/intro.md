@@ -2,7 +2,7 @@
 title: "Where a Buckling Column Wants Its Hinge: An Exact Integer Staircase from Euler's Problem"
 author: "Michaël Perreault"
 description: "A plain-English introduction to the exact rational hinge-migration staircase, Pell-equation ties, and bimodal buckling dichotomy in optimal discrete pinned-clamped Euler columns."
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** buckling, springs, hinges, Pell equation.
 
-*Version 1.0, 2026-12-30. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822620](https://doi.org/10.5281/zenodo.25822620). Preprint. CC BY 4.0.*
 
 # A chain of rigid bars and rotational springs {#sec.chain}
 

@@ -2,7 +2,7 @@
 title: "Exact All-N Rational Hinge-Migration Staircase and Pell Tie Sequence in the Optimal Discrete Pinned-Clamped Euler Column"
 description: "We solve the optimal buckling-load problem for an N-link pinned-clamped discrete Euler column under a linear rotational-stiffness budget, proving an exact all-N rational hinge-migration staircase, a Pell-equation tie sequence, and a unimodal-to-bimodal dichotomy."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -34,7 +34,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 74K10 (primary); 49R05, 74P10, 11D09 (secondary).
 
-*Version 1.0, 2026-12-30. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822620](https://doi.org/10.5281/zenodo.25822620). Preprint. CC BY 4.0.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -359,7 +359,7 @@ The linear rotational-stiffness budget $\sum_{j=0}^{N-1} k_j = 1$ converts the d
 
 # Code and data {#sec.code}
 
-The proofs, certifier, verification scripts, figure generators and outputs accompany this manuscript. The code and data are archived at https://github.com/mik-tf/discrete-euler-column-hinge-staircase; the archived DOI is added in version 1.0.1.
+The proofs, certifier, verification scripts, figure generators and outputs accompany this manuscript. The code and data are archived at https://github.com/mik-tf/discrete-euler-column-hinge-staircase (DOI: 10.5281/zenodo.25822620).
 
 # Acknowledgements {#sec.ack .unnumbered}
 

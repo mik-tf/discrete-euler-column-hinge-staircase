@@ -2,7 +2,9 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30. (DOI to be added)
+Version 1.0.1, 2026-12-31. (DOI: [10.5281/zenodo.25822620](https://doi.org/10.5281/zenodo.25822620))
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25822620.svg)](https://doi.org/10.5281/zenodo.25822620)
 
 We solve the exact optimal buckling-load problem for an `N`-link (`N >= 3`) pinned-clamped discrete rigid-bar Euler column under a linear unit rotational-stiffness budget (`sum_{j=0}^{N-1} k_j = 1`). In contrast to classical continuum and discrete strongest-column models with quadratic-area stiffness scaling `k_j ~ A_j^2`, the linear stiffness budget produces an exact all-`N` rational hinge-migration staircase governed by a pure integer inequality and a negative Pell-equation tie sequence.
 
@@ -40,7 +42,7 @@ The Lean 4 project (`lean/`) builds cleanly with zero `sorry`, zero `native_deci
 
 ## Cite as
 
-Michaël Perreault, *Exact All-N Rational Hinge-Migration Staircase and Pell Tie Sequence in the Optimal Discrete Pinned-Clamped Euler Column*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Exact All-N Rational Hinge-Migration Staircase and Pell Tie Sequence in the Optimal Discrete Pinned-Clamped Euler Column*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 
