@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Exact All-N Rational Hinge-Migration Staircase and Pell Tie Sequence in the Optimal Discrete Pinned-Clamped Euler Column"
+type: article
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: Independent researcher
+date-released: 2026-12-30
+version: "1.0"
+repository-code: "https://github.com/mik-tf/discrete-euler-column-hinge-staircase"
+license: CC-BY-4.0
+keywords:
+  - Euler column
+  - strongest column
+  - discrete buckling
+  - eigenvalue optimization
+  - Pell equation
+  - bimodal buckling

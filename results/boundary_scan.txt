@@ -1,0 +1,11 @@
+=================================================================
+Adversarial Boundary-Hypothesis Scan
+=================================================================
+PASS [B1] N=3 tie boundary: m=0 unimodal [0.5, 1.5], m=1 bimodal [0.5, 0.5]
+PASS [B2] Selector uniqueness/tie dichotomy N=3..1000 (293 staircase jumps verified)
+PASS [B3] Pell ties N in {3, 20, 119, 696, 4059}: exact d_m = +1, d_{m+1} = -1, B equal
+PASS [B4] Zero-hinge-jump family d=0 at N in {8, 49, 288, 1681}
+PASS [B5] Open-segment convex mixtures at N=20 (s=1e-7..1-1e-7) preserve P*(20)=1/350
+PASS [B6] N=2 trivial boundary (single m=0, no internal hinge m >= 1) verified; N >= 3 hypothesis sharp for staircase
+
+ALL BOUNDARY-HYPOTHESIS SCAN CHECKS PASS.

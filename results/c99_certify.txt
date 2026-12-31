@@ -1,0 +1,15 @@
+N= 3 m*=1 P*=1/2
+N= 4 m*=1 P*=3/10
+N= 5 m*=1 P*=4/25
+N= 6 m*=1 P*=5/56
+N= 7 m*=2 P*=5/84
+N= 8 m*=2 P*=1/24
+N= 9 m*=2 P*=7/240
+N=10 m*=3 P*=7/330
+Pell tie N=  3 m=  0/  1: (2N+1)^2 - 2(2n_low+1)^2 = -1, B = 2/1, P* = 1/2
+Pell tie N= 20 m=  5/  6: (2N+1)^2 - 2(2n_low+1)^2 = -1, B = 350/1, P* = 1/350
+Pell tie N=119 m= 34/ 35: (2N+1)^2 - 2(2n_low+1)^2 = -1, B = 69020/1, P* = 1/69020
+Pell tie N=696 m=203/204: (2N+1)^2 - 2(2n_low+1)^2 = -1, B = 13663988/1, P* = 1/13663988
+SELFTEST PASS: 1 clean control passed, 4/4 sabotaged mutants rejected.
+ALL C99 EXACT RATIONAL CHECKS PASS (N=3..50, Pell N in {3,20,119,696}).
+FMA=0, -O0 == -O2 == UBSan, SHA-256=84470ff94d6c702b0578c793c68c22978d8e62538996c530fa84fdb1085a111d

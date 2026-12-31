@@ -1,0 +1,86 @@
+{
+  "ok": true,
+  "challenge": "lean/Challenge.lean",
+  "sha256": "ba246bb34edd3e56d88096f30290a210d56052afcede703b4f6070b3ef294ca4",
+  "lines": 136,
+  "theorems": [
+    "DiscreteEulerColumn.compliance_diff_formula",
+    "DiscreteEulerColumn.pell_tie_iff",
+    "DiscreteEulerColumn.selector_minimizes_compliance",
+    "DiscreteEulerColumn.exists_selector_m",
+    "DiscreteEulerColumn.small_N_exact_values",
+    "DiscreteEulerColumn.upper_bound_test_vector",
+    "DiscreteEulerColumn.optK_feasible",
+    "DiscreteEulerColumn.stub_and_tail_cauchy_lower_bound",
+    "DiscreteEulerColumn.global_optimality_all_N",
+    "DiscreteEulerColumn.bimodal_attainment_m_pos",
+    "DiscreteEulerColumn.unimodal_N3_m0",
+    "DiscreteEulerColumn.continuum_hinge_ratio_bound"
+  ],
+  "modules": [
+    "DiscreteEulerColumn"
+  ],
+  "axioms": {
+    "DiscreteEulerColumn.compliance_diff_formula": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DiscreteEulerColumn.pell_tie_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DiscreteEulerColumn.selector_minimizes_compliance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DiscreteEulerColumn.exists_selector_m": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DiscreteEulerColumn.small_N_exact_values": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DiscreteEulerColumn.upper_bound_test_vector": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DiscreteEulerColumn.optK_feasible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DiscreteEulerColumn.stub_and_tail_cauchy_lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DiscreteEulerColumn.global_optimality_all_N": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DiscreteEulerColumn.bimodal_attainment_m_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DiscreteEulerColumn.unimodal_N3_m0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DiscreteEulerColumn.continuum_hinge_ratio_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "errors": []
+}

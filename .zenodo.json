@@ -1,0 +1,31 @@
+{
+  "title": "Exact All-N Rational Hinge-Migration Staircase and Pell Tie Sequence in the Optimal Discrete Pinned-Clamped Euler Column",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/discrete-euler-column-hinge-staircase",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>We solve the optimal buckling-load problem for an N-link (N &gt;= 3) pinned-clamped discrete rigid-bar Euler column under a unit linear rotational-stiffness budget (sum k_j = 1). Unlike classical strongest-column models with quadratic-area stiffness scaling, the linear budget yields an exact all-N rational optimal load P_*(N) = 1 / min_m B(N, m) characterized by the pure integer inequality 2n(n-1) &lt;= N(N+1) &lt;= 2n(n+1) with n = N - m*, attained by an explicit rational spring distribution carrying a zero-stiffness hinge k_{m*}^* = 0. Adjacent hinge indices m and m+1 tie along the negative Pell sequence (2N+1)^2 - 2(2(N-m-1)+1)^2 = -1 (N = 3, 20, 119, 696, ...), where convex mixtures make the hinge optional. The optimal design is unimodal at N = 3, m* = 0 and has exact bimodal multiplicity 2 for all m* &gt;= 1, converging to the continuum hinge ratio 1 - 1/sqrt(2) and rescaled load 12 + 9 sqrt(2). The optimality bounds are proved in Lean 4 (Mathlib v4.36.0) without square roots and verified by an exact rational zero-libm C99 certifier and Python checks.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Euler column",
+    "strongest column",
+    "discrete buckling",
+    "eigenvalue optimization",
+    "Pell equation",
+    "bimodal buckling"
+  ],
+  "language": "eng"
+}

@@ -1,0 +1,32 @@
+⚠ [18250/18262] Replayed DiscreteEulerColumn.Defs
+warning: DiscreteEulerColumn/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18262] Ran DiscreteEulerColumn.Defs:irArts
+warning: DiscreteEulerColumn/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18262 jobs).
+'DiscreteEulerColumn.complianceB_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteEulerColumn.compliance_diff_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteEulerColumn.pell_tie_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteEulerColumn.selector_minimizes_compliance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteEulerColumn.exists_selector_m' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteEulerColumn.small_N_exact_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteEulerColumn.testVec_sumZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteEulerColumn.testVec_norm_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteEulerColumn.testVec_delta_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteEulerColumn.upper_bound_test_vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteEulerColumn.optK_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteEulerColumn.stub_and_tail_cauchy_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteEulerColumn.global_optimality_all_N' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteEulerColumn.bimodal_attainment_m_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteEulerColumn.unimodal_N3_m0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteEulerColumn.continuum_hinge_ratio_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== leanchecker DiscreteEulerColumn.Defs ===
+PASS
+=== leanchecker DiscreteEulerColumn.Compliance ===
+PASS
+=== leanchecker DiscreteEulerColumn.UpperBound ===
+PASS
+=== leanchecker DiscreteEulerColumn.LowerBound ===
+PASS
+=== leanchecker DiscreteEulerColumn.Main ===
+PASS
+ok   lean-challenge-check: 12 theorem(s), 136 lines, sha256=ba246bb34edd3e56d88096f30290a210d56052afcede703b4f6070b3ef294ca4
